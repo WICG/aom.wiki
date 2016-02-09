@@ -13,3 +13,5 @@ This group is narrowly focused on the goal of creating a scripting API for web a
 ## [[Use cases|Use-cases]]
 
 ## [[Requirements|Requirements]]
+
+## [[Scope|Scope]]
